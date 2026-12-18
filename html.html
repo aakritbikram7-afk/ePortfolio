@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML | My Full Stack Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+    /* the live demo sits in a dashed box */
+    .demo {
+      border: 2px dashed #0d6efd;
+      border-radius: 10px;
+      padding: 20px;
+      background: #f8f9fa;
+    }
+    pre {
+      background: #212529;
+      color: #f8f9fa;
+      padding: 15px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+      max-height: 420px;
+      overflow: auto;
+    }
+    .mini { background: #fff; border-radius: 8px; overflow: hidden; font-size: 0.9rem; }
+    .mini nav { background: #212529; padding: 8px 12px; }
+    .mini nav a { color: #fff; }
+    .mini header { background: linear-gradient(135deg, #0d6efd, #6f42c1); color: #fff; padding: 14px; }
+    .mini header h1 { font-size: 1.4rem; margin: 0; }
+    .mini header p { margin: 0; opacity: 0.85; }
+    .mini main { padding: 10px; }
+    .mini section { background: #f8f9fa; border-radius: 6px; padding: 10px; margin-bottom: 8px; }
+    .mini section h2 { font-size: 1.05rem; }
+    .mini img { border-radius: 50%; float: right; margin-left: 10px; }
+    .mini section::after { content: ""; display: block; clear: both; }
+    .mini footer { background: #e9ecef; padding: 8px 12px; text-align: center; }
+    .mini.show-tags nav, .mini.show-tags header, .mini.show-tags main, .mini.show-tags section,
+    .mini.show-tags footer { outline: 2px dashed #dc3545; outline-offset: -2px; }
+    .mini.show-tags nav::before { content: "<nav>"; }
+    .mini.show-tags header::before { content: "<header>"; }
+    .mini.show-tags main::before { content: "<main>"; }
+    .mini.show-tags section::before { content: "<section>"; }
+    .mini.show-tags footer::before { content: "<footer>"; }
+    .mini.show-tags nav::before, .mini.show-tags header::before, .mini.show-tags main::before,
+    .mini.show-tags section::before, .mini.show-tags footer::before {
+      display: inline-block; background: #ffc107; color: #000; font-size: 0.7rem;
+      font-weight: 600; padding: 1px 6px; border-radius: 4px; margin-right: 6px; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link active" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-4 fw-bold">HTML</h1>
+      <p class="lead">HyperText Markup Language: the skeleton of every web page</p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+    <section class="mb-5">
+      <h2>What is HTML?</h2>
+      <p>HTML is the language that gives a web page its structure. It uses <strong>tags</strong>, such as <code>&lt;h1&gt;</code> for a heading or <code>&lt;p&gt;</code> for a paragraph, to tell the browser what each piece of content is. If a website were a house, HTML would be the walls and rooms, CSS would be the paint, and JavaScript would be the electricity.</p>
+    </section>
+
+    <section class="mb-5">
+      <h2>What I understood</h2>
+      <ul>
+        <li>Every page starts with <code>&lt;!DOCTYPE html&gt;</code>, then <code>&lt;head&gt;</code> for information about the page and <code>&lt;body&gt;</code> for what the visitor sees.</li>
+        <li>Semantic tags such as <code>&lt;nav&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;section&gt;</code> and <code>&lt;footer&gt;</code> describe the meaning of content. They help screen readers and Google understand the page.</li>
+        <li>Headings go from <code>&lt;h1&gt;</code> (most important) to <code>&lt;h6&gt;</code>.</li>
+        <li><code>&lt;a&gt;</code> makes a link and <code>&lt;img&gt;</code> shows a picture.</li>
+      </ul>
+    </section>
+
+    <section class="mb-5">
+      <h2>My demo: a small profile page</h2>
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <div class="demo"><button class="btn btn-sm btn-warning mb-2" id="tagBtn">Show the tag names</button>
+          <div class="mini" id="miniPage"><nav><a href="#">Home</a> | <a href="#">About</a> | <a href="#">Contact</a></nav>
+<header>
+  <h1>Aakrit Baruwal</h1>
+  <p>Junior Full Stack Developer</p>
+</header>
+<main>
+  <section>
+    <h2>About me</h2>
+    <img src="Images/profile.jpg" alt="Photo of Aakrit Baruwal" width="80">
+    <p>I am a computing student at ISMT College.</p>
+  </section>
+  <section>
+    <h2>My skills</h2>
+    <ul>
+      <li>HTML and CSS</li>
+      <li>Bootstrap</li>
+      <li>JavaScript</li>
+    </ul>
+  </section>
+</main>
+<footer>&copy; 2026 Aakrit Baruwal</footer></div></div>
+          <p class="small text-muted mt-2 mb-0">Click the button to label each part with its tag.</p>
+        </div>
+        <div class="col-lg-6">
+          <h5>Code</h5>
+          <h6 class="fw-bold">HTML</h6>
+          <pre><code>&lt;nav&gt;&lt;a href="#"&gt;Home&lt;/a&gt; | &lt;a href="#"&gt;About&lt;/a&gt; | &lt;a href="#"&gt;Contact&lt;/a&gt;&lt;/nav&gt;
+&lt;header&gt;
+  &lt;h1&gt;Aakrit Baruwal&lt;/h1&gt;
+  &lt;p&gt;Junior Full Stack Developer&lt;/p&gt;
+&lt;/header&gt;
+&lt;main&gt;
+  &lt;section&gt;
+    &lt;h2&gt;About me&lt;/h2&gt;
+    &lt;img src="Images/profile.jpg" alt="Photo of Aakrit Baruwal" width="80"&gt;
+    &lt;p&gt;I am a computing student at ISMT College.&lt;/p&gt;
+  &lt;/section&gt;
+  &lt;section&gt;
+    &lt;h2&gt;My skills&lt;/h2&gt;
+    &lt;ul&gt;
+      &lt;li&gt;HTML and CSS&lt;/li&gt;
+      &lt;li&gt;Bootstrap&lt;/li&gt;
+      &lt;li&gt;JavaScript&lt;/li&gt;
+    &lt;/ul&gt;
+  &lt;/section&gt;
+&lt;/main&gt;
+&lt;footer&gt;&amp;copy; 2026 Aakrit Baruwal&lt;/footer&gt;</code></pre>
+          <h5>How it works</h5>
+          <p>The page is split into parts with semantic tags: <code>&lt;nav&gt;</code> holds the links, <code>&lt;header&gt;</code> holds my name in an <code>&lt;h1&gt;</code>, <code>&lt;main&gt;</code> holds two <code>&lt;section&gt;</code>s with <code>&lt;h2&gt;</code> headings, and <code>&lt;footer&gt;</code> is the bottom. The photo is an <code>&lt;img&gt;</code> with <code>alt</code> text, and the skills are a <code>&lt;ul&gt;</code> list. A little CSS adds the colours.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; <span id="year">2026</span> Aakrit Baruwal | Full Stack Portfolio</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // label each part of the demo page with its tag
+    document.getElementById("tagBtn").addEventListener("click", function () {
+      const box = document.getElementById("miniPage");
+      box.classList.toggle("show-tags");
+      this.textContent = box.classList.contains("show-tags") ? "Hide the tag names" : "Show the tag names";
+    });
+  </script>
+  <!-- my own JavaScript for every page -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Stack | My Full Stack Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+  </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">My Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Full Stack Development</h1>
+      <p class="lead">Front end, back end and database, shown with my real project</p>
+    </div>
+  </header>
+
+  <main class="container my-5">
+
+
+    <!-- SECTION 1 -->
+    <section class="mb-5">
+      <h2>What is Full Stack Development?</h2>
+      <p>
+        Full stack development means building both the front end and the back end of a website, including the database. A full stack developer can work on all three parts. For example, I built the Kripa Dental Clinic website, where I designed the pages patients see, wrote the logic that handles appointment bookings, and connected it to a database that stores the bookings.
+      </p>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="mb-5">
+      <h2>Front End, Back End and Database</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <h4>Front End</h4>
+            <p>The front end is the part of a website that users see and interact with, such as the design, buttons, forms and login pages. On the Kripa Dental Clinic site, I built the front end with React and Next.js, including the appointment booking form.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <h4>Back End</h4>
+            <p>The back end is the "brain" of a website. It handles the logic and processing that users do not see. On my dental site, when a patient clicks "Confirm Appointment", the code sends the booking to the server, and middleware checks that only a logged-in admin can open the admin page.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 p-3">
+            <h4>Database</h4>
+            <p>A database is where a website stores users' information and data. My dental site uses Supabase. Appointments, patient reviews and the dentist's articles are saved in separate tables, so the clinic can view and manage them later.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: My project -->
+    <section class="mb-5">
+      <h2>My Project: Kripa Dental Clinic</h2>
+      <p>Live website: <a href="https://www.kripadentalclinic.com.np/" target="_blank">kripadentalclinic.com.np</a></p>
+
+      <h4 class="mt-4">How a booking works</h4>
+      <ol>
+        <li>The patient fills in the booking form (front end).</li>
+        <li>The handleSubmit function collects the form data into an appointment object.</li>
+        <li>The data is saved in the Supabase "appointments" table with status "Pending" (database).</li>
+        <li>The admin logs in, and middleware checks the login (back end).</li>
+        <li>The admin page reads the appointments so the clinic can confirm or reschedule them.</li>
+      </ol>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-4">
+          <figure>
+            <img src="Images/booking-form.png" class="img-fluid rounded shadow" alt="Booking form on the live site">
+            <figcaption class="small mt-2">1. Booking form (front end)</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4">
+          <figure>
+            <img src="Images/submit-code.png" class="img-fluid rounded shadow" alt="handleSubmit code that saves the booking">
+            <figcaption class="small mt-2">2. handleSubmit sends the data to Supabase</figcaption>
+          </figure>
+        </div>
+        <div class="col-md-4">
+          <figure>
+            <img src="Images/admin-blurred.png" class="img-fluid rounded shadow" alt="Admin panel with patient details blurred">
+            <figcaption class="small mt-2">3. Admin panel (patient details blurred for privacy)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; <span id="year">2026</span> Aakrit Baruwal | Full Stack Portfolio</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- my own JavaScript for every page -->
+  <script src="script.js"></script>
+</body>
+</html>
